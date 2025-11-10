@@ -1,0 +1,17 @@
+name: acoustic
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.13
+  - numpy
+  - scipy
+  - scikit-learn
+  - pandas
+  - matplotlib
+  - seaborn
+  - jupyter
+  - pip
+  - pip:
+      - soundfile
+      - librosa
